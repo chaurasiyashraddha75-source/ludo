@@ -1,0 +1,6 @@
+{
+  "name": "Fruit Memory",
+  "description": "A simple, tactile 12-card fruit emoji memory matching game with move counter and timer.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
